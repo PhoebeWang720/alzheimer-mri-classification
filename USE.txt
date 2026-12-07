@@ -1,0 +1,2 @@
+# 啟動虛擬環境（看到 (venv) 才算成功）
+.\venv\Scripts\Activate.ps1
